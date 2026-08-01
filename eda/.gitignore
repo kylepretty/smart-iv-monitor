@@ -1,0 +1,9 @@
+# KiCad local and log files
+*.bak
+*.kicad_prl
+*-bak
+*.lck
+fp-info-cache
+
+# Output manufacturing directories (optional)
+/gerbers/
