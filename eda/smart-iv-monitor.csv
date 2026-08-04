@@ -1,0 +1,21 @@
+Reference,Qty,Value,Footprint,Datasheet,LCSC Part
+D1,1,SMBJ13A_C151252,easyeda:SMB_L4.6-W3.6-LS5.3-RD,https://lcsc.com/product-detail/TVS_Littelfuse_SMBJ13A_Littelfuse-SMBJ13A_C151252.html,C151252
+F1,1,5,,,
+L1,1,3.3u,,,
+L2,1,2.2u,,,
+L4,1,0,,,
+OLED1,1,HS154L03W2C01,easyeda:OLED-TH_-4P-L42.4-W38.0-P2.54,https://www.lcsc.com/datasheet/C7465999.pdf,C7465999
+Q1,1,AO3400A,Package_TO_SOT_SMD:SOT-23,http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf,
+"RJ1,RJ2",2,5555153-1,easyeda:RJ45-TH_5555153-1,https://lcsc.com/product-detail/Ethernet-Connectors-Modular-Connectors_TE-Connectivity_5555153-1_TE-Connectivity-5555153-1_C125072.html,C125072
+RV1,1,50k,,,
+"SW1,SW2",2,SKRPACE010,easyeda:KEY-SMD_4P-L4.2-W3.2-P2.20-LS4.6,https://lcsc.com/product-detail/Tactile-Switches_ALPS_SKRPACE010_SKRPACE010_C139797.html,C139797
+SW3,1,PEC11R-4215F-S0024,easyeda:SW-TH_5P-L12.5-W13.4-P2.50-LS14.5,https://lcsc.com/product-detail/Coded-Rotary-Switches_BOURNS_PEC11R-4215F-S0024_PEC11R-4215F-S0024_C143790.html,C143790
+U1,1,ESP32-C6-WROOM-1-N8,easyeda:WIRELM-SMD_ESP32-C6-WROOM-1,https://www.lcsc.com/datasheet/C5366877.pdf,C5366877
+U2,1,TPS56637RPAR,easyeda:VQFN-HR-10_L3.0-W3.0_RPA,https://www.lcsc.com/datasheet/C841386.pdf,C841386
+U3,1,TPS62913RPUR,easyeda:QFN-10_L2.0-W2.0-P0.50_TPS62912RPUR,https://www.lcsc.com/datasheet/C5189914.pdf,C5189914
+U4,1,ADS1232IPW,easyeda:TSSOP-24_L7.8-W4.4-P0.65-LS6.4-BL,https://lcsc.com/product-detail/Analog-To-Digital-Converters-ADCs_TI_ADS1232IPW_ADS1232IPW_C27919.html,C27919
+U5,1,YK4410203000G,easyeda:CONN-TH_YK4410203000G,https://www.lcsc.com/datasheet/C6759523.pdf,C6759523
+U6,1,10168207-00011LF,easyeda:USB-C-SMD_10168207-00011LF,https://www.lcsc.com/datasheet/C22466648.pdf,C22466648
+U7,1,640454-3,easyeda:CONN-TH_3P-P2.54_L5.7-W7.6,https://lcsc.com/product-detail/Others_TE-Connectivity_640454-3_TE-Connectivity-640454-3_C305803.html,C305803
+U8,1,640454-4,easyeda:CONN-TH_640454-4,https://lcsc.com/product-detail/Others_TE-Connectivity_640454-4_TE-Connectivity-640454-4_C305804.html,C305804
+U9,1,TPS259474LRPWR,easyeda:VQFN-10_L2.0-W2.0-P0.45-TL,https://www.lcsc.com/datasheet/C2864845.pdf,C2864845
