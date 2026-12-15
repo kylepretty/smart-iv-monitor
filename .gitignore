@@ -1,1 +1,19 @@
+# KiCad local state
+.history/
+_restore_backup_*/
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+*-bak
+fp-info-cache
+
+# Autorouter exchange files
+*.dsn
+*.ses
+
+# Manufacturing output
+gerbers/
+
+# Downloaded 3D models
 easyeda.3dshapes/
