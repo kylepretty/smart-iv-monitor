@@ -1,0 +1,52 @@
+﻿Build qty,Buy qty,Value / item,References / connection,Manufacturer,Manufacturer part number,Mounting,KiCad footprint,Notes
+3,3,10n,"C1, C2, C6",TDK,C2012X7R2E103K125AE,SMD 0805,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"X7R, 250 V"
+6,6,100n,"C3, C4, C7, C15, C16, C19",TDK,C2012X7R1H104K125AE,SMD 0805,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"X7R, 50 V"
+3,3,10u,"C5, C10, C14",Murata,GRM31CR71E106KA12L,SMD 1206,Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,"X7R, 25 V"
+2,2,1u,"C8, C12",TDK,C2012X7R1E105K125AB,SMD 0805,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"X7R, 25 V"
+2,2,22u,"C9, C11",Wurth Elektronik,870055673002,THT,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"22 uF, 35 V polymer, polarized"
+1,1,220u,C13,Wurth Elektronik,860010273009,THT,Capacitor_THT:CP_Radial_D6.3mm_P2.50mm,"220 uF, 10 V electrolytic, polarized"
+1,1,47u,C17,Wurth Elektronik,860010272003,THT,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,"47 uF, 10 V electrolytic, polarized"
+1,1,470u,C18,Wurth Elektronik,860020374012,THT,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,"470 uF, 16 V electrolytic, polarized"
+1,1,47n,C20,KEMET,C0805C473K5RACTU,SMD 0805,Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,"X7R, 50 V, UVLO sense filter"
+1,1,C503B-RCN-CW0Z0AA1,D1,Cree LED,C503B-RCN-CW0Z0AA1,THT,LED_THT:LED_D5.0mm,Red 5 mm LED
+1,1,P6KE15A,D2,Taiwan Semiconductor,P6KE15A,THT,Diode_THT:D_DO-15_P12.70mm_Horizontal,Unidirectional TVS
+1,1,BAT46,D3,Vishay,BAT46-TAP,THT,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,Supervisor supply series Schottky
+1,1,BZX55C12,D4,Vishay,BZX55C12-TAP,THT,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,12 V MOSFET gate clamp
+1,1,NAU7802,J1,Chip Quik,HDR100IMP40M-G-V-TH,THT,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Cut 6 positions from one shared 40-pin strip
+1,1,IR_IN,J3,Amphenol,TC0203620000G,THT,SamacSys:TC0203620000G,2-position terminal block
+1,0,OLED_OUT,J4,Chip Quik,HDR100IMP40M-G-V-TH,THT,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Cut 4 positions from one shared 40-pin strip
+1,1,BAT_IN,J5,Amphenol,TC0203620000G,THT,SamacSys:TC0203620000G,2-position terminal block
+1,0,SERVO,J6,Chip Quik,HDR100IMP40M-G-V-TH,THT,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Cut 3 positions from one shared 40-pin strip
+1,1,IR_OUT,J7,Amphenol,TC0203620000G,THT,SamacSys:TC0203620000G,2-position terminal block
+1,0,PROG,JP1,Chip Quik,HDR100IMP40M-G-V-TH,THT,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Cut 2 positions from one shared 40-pin strip
+1,1,PS1420P02CT,LS1,TDK,PS1420P02CT,THT,Hybrid:TDK_PS1420P02CT_D14mm_P5mm,"14 mm body, 11 mm height, 5 mm pitch; verify enclosure clearance"
+1,1,TSR_1.5-2433E,PS1,Traco Power,TSR 1.5-2433E,THT,Converter_DCDC:Converter_DCDC_TRACO_TSR1.5-24xxE_24120E_THT,3.3 V DC/DC regulator
+1,1,OKX-T_5-D12P-C,PS2,Murata Power Solutions,OKX-T/5-D12P-C,THT,SamacSys:OKXT5D12PC,Servo regulator set to approximately 5.5 V
+3,3,KSP2222ABU,"Q1, Q2, Q4",onsemi,KSP2222ABU,THT,Package_TO_SOT_THT:TO-92_Inline,Emitter/base/collector = pins 1/2/3
+1,1,FQP27P06,Q3,onsemi,FQP27P06,THT,Package_TO_SOT_THT:TO-220-3_Vertical,P-channel high-side power switch
+6,6,10k,"R1, R2, R3, R6, R9, R13",YAGEO,RC1206FR-0710KL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+2,2,220,"R4, R16",YAGEO,RC1206FR-07220RL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,1.3k,R5,YAGEO,RC1206FR-071K3L,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,365k,R7,YAGEO,RC1206FR-07365KL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,20.5k,R8,YAGEO,RC1206FR-0720K5L,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,470,R10,YAGEO,RC1206FR-07470RL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+2,2,100k,"R11, R20",YAGEO,RC1206FR-07100KL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,47,R12,YAGEO,RC2512FK-0747RL,SMD 2512,Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder,"1%, 1 W"
+1,1,4.7,R14,YAGEO,RC1206FR-074R7L,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+2,2,1k,"R18, R21",YAGEO,RC1206FR-071KL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,2.2k,R19,YAGEO,RC1206FR-072K2L,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,22k,R22,YAGEO,RC1206FR-0722KL,SMD 1206,Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,"1%, 0.25 W"
+1,1,PEC12R-3220F-S0024,S1,Bourns,PEC12R-3220F-S0024,THT,SamacSys:PEC12R3220FS0024,Encoder with push switch
+1,1,ESP32-C6-DevKitM-1,U1,Espressif,ESP32-C6-DevKitM-1-N4,THT module,PCM_Espressif:ESP32-C6-DevKitM-1,Development board with preinstalled headers
+1,1,TL7700CP,U5,Texas Instruments,TL7700CP,THT DIP-8,Package_DIP:DIP-8_W7.62mm,Battery undervoltage supervisor
+1,1,Load-cell amplifier,J1 mate,Adafruit,4538,Off-board,,NAU7802 module
+1,1,Strain-gauge load cell,Load cell,Adafruit,4541,Off-board,,Connects to NAU7802 module
+1,1,OLED module,J4 mate,Seeed Studio,104020208,Off-board,,Verify mating cable pin order
+1,1,Servo,J6 mate,DFRobot,SER0057,Off-board,,Servo rail is approximately 5.5 V
+1,1,IR phototransistor,J3 mate,Vishay,TEFT4300,Off-board,,Preserve polarity at terminal
+1,1,IR LED,J7 mate,Vishay,TSAL4400,Off-board,,Preserve polarity at terminal
+1,1,Programming jumper,JP1 shunt,Amphenol,68786-102LF,Off-board,,Removable 2.54 mm shunt
+1,1,M12 battery adapter,J5 harness,Crivnhar,,Off-board,,Milwaukee M12 compatible adapter with inline fuse
+1,2,2 A blade fuse,J5 harness,Littelfuse,0287002.PXCN,Off-board,,One installed and one spare
+1,1,IV solution set,Mechanical,Baxter Healthcare,,Off-board,,103-inch set with Duo-Vent spike and roller clamp
+1,1,M4 fastener kit,Mechanical,Kalote,,Off-board,,Use appropriate length from kit
