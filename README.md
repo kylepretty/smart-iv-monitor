@@ -10,7 +10,7 @@ Memorial University of Newfoundland, Capstone Group 10.
 
 The through-hole version is the current implementation:
 [`through-hole/smart-iv-monitor-tht/`](through-hole/smart-iv-monitor-tht/).
-Open `smart-iv-monitor-tht.kicad_pro` in KiCad 10.
+Built in KiCad 10.0.5. Open `smart-iv-monitor-tht.kicad_pro` in KiCad 10.
 
 - [Schematic PDF](through-hole/smart-iv-monitor-tht/smart-iv-monitor-tht.pdf)
 - [BOM export](through-hole/smart-iv-monitor-tht/smart-iv-monitor-tht.csv)
